@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"d:/gus&yarn/bg\")",
+      "Bash(ls \"d:/gus&yarn\")",
+      "Bash(ls \"d:/gus&yarn/charachter\")",
+      "Bash(node --version)",
+      "Bash(python -m http.server 3000)",
+      "Bash(ls \"d:/gus&yarn/land\")",
+      "Bash(ls \"d:/gus&yarn/mountain\")",
+      "Bash(ls \"d:/gus&yarn/mount\")",
+      "Bash(ls \"d:/gus&yarn/cloud\")",
+      "Bash(ls \"d:/gus&yarn/fimga\")",
+      "Bash(ls \"d:/gus&yarn/fimga/\")",
+      "Bash(npx http-server -p 3000 -c-1)",
+      "Bash(ls \"d:/gus&yarn/fimga/cheracter_animation_v1/\")"
+    ]
+  }
+}
